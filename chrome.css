@@ -1,0 +1,9 @@
+#tabbrowser-tabs {
+  font-size: var(--dp-tab-font-size) !important;
+  font-weight: var(--dp-tab-font-weight) !important;
+}
+
+/* Pending tabs opacity*/
+.tabbrowser-tab[pending="true"] {
+    opacity: var(--dp-pending-tab-opacity) !important;
+}

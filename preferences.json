@@ -1,0 +1,26 @@
+[
+    {
+        "property": "dp.tab.font.size",
+        "label": "Tab font size \"1.3em\" or \"20px\"",
+        "type": "string",
+        "defaultValue": "1.3em"
+    },
+    {
+        "property": "dp.tab.font.weight",
+        "label": "Tab font weight \"normal\", \"bold\", \"500\" etc.",
+        "type": "string",
+        "defaultValue": "500"
+    },
+    {
+        "property": "tab.min.height",
+        "label": "Tab minimum height in pixels",
+        "type": "string",
+        "defaultValue": "30px"
+    },
+    {
+        "property": "dp.pending.tab.opacity",
+        "label": "Pending tab opacity (0.0 - 1.0)",
+        "type": "string",
+        "defaultValue": "0.6"
+    }
+]
